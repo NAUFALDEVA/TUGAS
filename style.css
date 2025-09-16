@@ -1,0 +1,35 @@
+body{
+    font-family: Georgia;
+    
+    
+}
+
+.head {
+    text-align: center;
+}
+
+.foto {
+      margin-left: 1%;
+      width: 160px;
+      height: 200px;
+      border-radius: 10%;
+      border: 3px solid #000;
+      margin-bottom: 20px;
+    }
+
+.isi{
+    margin-left: 3%;
+    margin-bottom: 3%;
+}
+h3{
+    margin-left: 1%;
+    margin-top: -20px;
+}
+
+.jarak1{
+    margin-top: -20px;
+}
+
+.jarak{
+    margin-top: 50px;
+}
